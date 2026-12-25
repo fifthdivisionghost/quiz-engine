@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="856" viewBox="0 0 560 856" role="img" aria-label="Quiz Engine terminal session">
+<rect x=".5" y=".5" width="559" height="855" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M1 36V11A10 10 0 0 1 11 1H549A10 10 0 0 1 559 11V36Z" fill="#161b22"/>
+<rect x="1" y="36" width="558" height="2" fill="#fb923c"/>
+<circle cx="20" cy="19" r="6" fill="#ff5f57"/><circle cx="40" cy="19" r="6" fill="#febc2e"/><circle cx="60" cy="19" r="6" fill="#28c840"/>
+<text x="280.0" y="23" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="13">quiz-engine</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e6edf3">
+<text x="24" y="64" xml:space="preserve" style="white-space:pre"><tspan fill="#8b949e">$ python3 main.py</tspan></text>
+<text x="24" y="84" xml:space="preserve" style="white-space:pre">Your name: <tspan fill="#fb923c" font-weight="bold">riya</tspan></text>
+<text x="24" y="104" xml:space="preserve" style="white-space:pre">1) Python basics</text>
+<text x="24" y="124" xml:space="preserve" style="white-space:pre">2) Functions and errors</text>
+<text x="24" y="144" xml:space="preserve" style="white-space:pre">Topic: <tspan fill="#fb923c" font-weight="bold">1</tspan></text>
+<text x="24" y="184" xml:space="preserve" style="white-space:pre">Q1. Which keyword skips to the next loop round?</text>
+<text x="24" y="204" xml:space="preserve" style="white-space:pre">   1) break</text>
+<text x="24" y="224" xml:space="preserve" style="white-space:pre">   2) pass</text>
+<text x="24" y="244" xml:space="preserve" style="white-space:pre">   3) continue</text>
+<text x="24" y="264" xml:space="preserve" style="white-space:pre">Answer: <tspan fill="#fb923c" font-weight="bold">3</tspan></text>
+<text x="24" y="284" xml:space="preserve" style="white-space:pre">Correct!</text>
+<text x="24" y="324" xml:space="preserve" style="white-space:pre">Q2. What does 7 // 2 give?</text>
+<text x="24" y="344" xml:space="preserve" style="white-space:pre">   1) 3.5</text>
+<text x="24" y="364" xml:space="preserve" style="white-space:pre">   2) 3</text>
+<text x="24" y="384" xml:space="preserve" style="white-space:pre">   3) 4</text>
+<text x="24" y="404" xml:space="preserve" style="white-space:pre">Answer: <tspan fill="#fb923c" font-weight="bold">2</tspan></text>
+<text x="24" y="424" xml:space="preserve" style="white-space:pre">Correct!</text>
+<text x="24" y="464" xml:space="preserve" style="white-space:pre">Q3. What is bool('')?</text>
+<text x="24" y="484" xml:space="preserve" style="white-space:pre">   1) False</text>
+<text x="24" y="504" xml:space="preserve" style="white-space:pre">   2) True</text>
+<text x="24" y="524" xml:space="preserve" style="white-space:pre">   3) An error</text>
+<text x="24" y="544" xml:space="preserve" style="white-space:pre">Answer: <tspan fill="#fb923c" font-weight="bold">1</tspan></text>
+<text x="24" y="564" xml:space="preserve" style="white-space:pre">Correct!</text>
+<text x="24" y="604" xml:space="preserve" style="white-space:pre">Q4. Which of these can be changed in place?</text>
+<text x="24" y="624" xml:space="preserve" style="white-space:pre">   1) tuple</text>
+<text x="24" y="644" xml:space="preserve" style="white-space:pre">   2) list</text>
+<text x="24" y="664" xml:space="preserve" style="white-space:pre">   3) str</text>
+<text x="24" y="684" xml:space="preserve" style="white-space:pre">Answer: <tspan fill="#fb923c" font-weight="bold">2</tspan></text>
+<text x="24" y="704" xml:space="preserve" style="white-space:pre">Correct!</text>
+<text x="24" y="744" xml:space="preserve" style="white-space:pre">Riya, you scored 4/4 (100%).</text>
+<text x="24" y="764" xml:space="preserve" style="white-space:pre">New personal best!</text>
+<text x="24" y="804" xml:space="preserve" style="white-space:pre">Leaderboard: Python basics</text>
+<text x="24" y="824" xml:space="preserve" style="white-space:pre">1. Riya         100%</text>
+</g>
+</svg>

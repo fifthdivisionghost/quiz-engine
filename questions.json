@@ -1,0 +1,14 @@
+{
+  "Python basics": [
+    {"ask": "What does 7 // 2 give?", "options": ["3", "3.5", "4"], "answer": "3"},
+    {"ask": "Which of these can be changed in place?", "options": ["tuple", "str", "list"], "answer": "list"},
+    {"ask": "What is bool('')?", "options": ["True", "False", "An error"], "answer": "False"},
+    {"ask": "Which keyword skips to the next loop round?", "options": ["break", "continue", "pass"], "answer": "continue"}
+  ],
+  "Functions and errors": [
+    {"ask": "What does a function without return give back?", "options": ["0", "None", "An error"], "answer": "None"},
+    {"ask": "Which block runs whether or not an error happened?", "options": ["else", "except", "finally"], "answer": "finally"},
+    {"ask": "What does int('abc') raise?", "options": ["ValueError", "TypeError", "NameError"], "answer": "ValueError"},
+    {"ask": "Inside a function, what type is args in *args?", "options": ["list", "tuple", "dict"], "answer": "tuple"}
+  ]
+}
